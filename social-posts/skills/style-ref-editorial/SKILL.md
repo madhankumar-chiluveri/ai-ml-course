@@ -15,6 +15,7 @@ Read [the design system](references/design-system.md) before creating an asset. 
 - [Comparison](references/comparison.jpg): aligned pastel panels and a strong headline.
 - [Decision primitives](references/primitives.jpg): grouped examples and labeled connectors.
 - [Architecture](references/architecture.jpg): system boundaries, branching paths, and short annotations.
+- [Expectation vs. reality path](references/expectation-vs-reality-path.md): compressed straight-line expectation rail above a numbered winding reality loop (`8`–`12` short nodes) with semantic pastel coding and prompt skeleton.
 
 The examples are internal study material from the user's `Downloads/style-ref` folder. Their claims and figures are not technical evidence.
 Use [the source manifest](references/source-manifest.json) to identify the original files and verify the saved copies.
@@ -27,7 +28,7 @@ Bundled OFL fonts and their licenses live in `assets/fonts/` for reproducible of
 3. Use a light near-white paper background (`#FEFDFA`), a heavy black headline, pastel surfaces, thin ink strokes, and restrained plum notes. Use the remaining color tokens and contrast guidance in the design system.
 4. Generate social artwork with image generation, including technical diagrams. Use SVG or code-drawn artwork only if the user explicitly requests it. Include characters only when their action clarifies the idea or improves the story. Verify every word and technical relationship.
 5. Use a readable sans-serif with clear gaps between letters and words. Choose normal-width type, open counters, and moderate weight. Avoid negative tracking, touching glyphs, compressed heavy headlines, and handwriting fonts unless explicitly requested. Inspect at feed size and regenerate cramped type.
-6. Vary composition with the information: a causal path, aligned comparison, timeline, branching decision, or trace.
+6. Vary composition with the information: a causal path, expectation-vs-reality path, aligned comparison, timeline, branching decision, or trace.
 7. Use `madvibe.ai` as the public visual credit. Omit publication and edition dates from artwork and public captions unless explicitly requested; keep source dates and verification timestamps in internal source notes. Export the chosen assets and inspect their mobile readability and rendered boundaries.
 
 ## Mad character

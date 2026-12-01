@@ -91,6 +91,7 @@ If the concept needs several explanatory paragraphs, simplify the joke or return
 - For a discovery post, start with a recognisable workplace tension. Show one specific engineering failure or trade-off through an action, a reversal, and a visible consequence. Use one readable image when it carries the whole joke.
 - Let the image carry the punchline. Keep the caption complementary. Add one useful engineering implication if it earns the space. Use benchmark detail when the visual makes a sourced comparison.
 - Test one LinkedIn meme per week for four weeks alongside technical posts. Compare like-aged reach and follower conversion. Treat cadence, timing, and visual choices as hypotheses. Review Instagram separately. [Account audit](../../audits/2026-11-19-linkedin-meme-reach.md)
+- Treat memes as top-of-funnel discovery, not standalone authority: pair each meme with an engineering proof post, and rebuild any reference joke into an original illustrated scene rather than pasting a recycled photo meme.
 
 ## Invocation example
 

@@ -83,3 +83,12 @@ Archetypes control the reasoning and carry a topic-specific editorial treatment�
 - Use analogies only when they reduce conceptual distance; never require one.
 - Use a soft follow CTA at most once per week.
 - Never claim or simulate a “top 1%” persona, copy an influencer's signature style, or guarantee performance.
+
+### Optional copy movement: Expectation vs. Reality Check
+
+Use inside **Production Blueprint**, **Production AI Failure File**, or **Engineering Field Notes** when contrasting a naive linear expectation against grounded production detours:
+
+1. **Dialogue hook:** pair a short naive request with one grounding question (`"<Shortcut request>."` / `"Which boundary breaks first?"`).
+2. **Solution-first symptom list:** 3–4 short `→` beats naming what teams try before diagnosing the real constraint.
+3. **Diagnostic shift:** list the concrete engineering checks, boundaries, or Phase 0 mechanics evaluated first.
+4. **Closing punch + optional CTA:** one tight contrast sentence (e.g., accelerating a broken boundary only produces faster rework) plus a practitioner question. Never copy `"Repost to save..."` / `"Follow me"` engagement footers or invented years-of-experience claims.

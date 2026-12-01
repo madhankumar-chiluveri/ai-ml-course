@@ -37,6 +37,7 @@ Accent colors identify meaning, not entire unrelated themes. Do not change typog
 - **One result:** headline, dominant result/plot, setup strip, limitation footer.
 - **Comparison:** two aligned columns with the decision criterion highlighted; avoid false winner language.
 - **Architecture:** one reading direction, labeled boundaries, numbered path only when sequence matters.
+- **Expectation vs. reality path:** compressed straight-line expectation rail above a numbered winding reality loop (8–12 short nodes, semantic color + numbers, zero path-through-text intersections).
 - **Failure:** visible symptom, causal path, fixed state, and verification marker.
 - **Carousel:** cover promises a concrete outcome; one reasoning step per slide; final slide summarizes action and limitation.
 - **Video:** show the outcome in the opening seconds, keep cursor/text legible, caption spoken content, and remove dead time.

@@ -16,6 +16,7 @@ The screenshot is a composition reference, not evidence that humour caused its v
 | Mechanism | Technical tension | Possible composition |
 |---|---|---|
 | Deadpan reply | Engineer expects agreement; a system returns an inconvenient fact | Two speech bubbles plus one decisive output |
+| Suppressed constraint | Optimistic pitch hides or silences the technical blocker | Foreground demo/promise while muting an actor or warning signal |
 | Escalation | The same attempted fix repeats or creates more work | Repeated action with a growing queue or stack |
 | Expectation versus mechanism | A label changes; execution behaviour does not | Aligned split showing the same underlying bottleneck |
 | Confidence undercut | A success claim meets a test or observable failure | Confident message followed by a restrained failure signal |

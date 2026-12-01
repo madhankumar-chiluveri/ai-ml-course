@@ -59,6 +59,10 @@ Make the measured output the largest object after the headline. Keep setup and l
 
 Use three to five numbered stages. Keep arrows simple and avoid crossing connectors.
 
+### Expectation vs. reality path
+
+Reserve the top quarter for a straight two-node expectation rail (`Start -> Ideal outcome`). Use the lower canvas for a continuous winding path of 8–12 numbered pastel nodes showing real detours before a Butter turning point and Mint outcome, keeping curves clear of all labels.
+
 ## Mobile clarity gate
 
 - Keep the headline under 12 words when possible.

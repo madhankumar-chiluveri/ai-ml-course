@@ -23,6 +23,7 @@ Use this router after identifying one audience, one idea, and one desired reader
 ## Format rules
 
 - Prefer **single image** for one mental model, measured result, comparison, or architecture card. Consult the project's latest audit before claiming an account-specific advantage.
+- Use an **expectation-vs-reality path** single image when contrasting a naive linear assumption with the real operational or debugging sequence (8–12 short labeled nodes); keep every step grounded in verified mechanics or firsthand work, and apply the project's visual system rather than copying another creator's layout.
 - Use **document/carousel** only when order, progression, branching, or several necessary panels carry meaning. Do not claim a reach advantage without current account evidence.
 - Use **text** for timely judgment, personal learning, or a concise field note. Compare medians as well as averages when the account has an outlier.
 - Use **native video** for a 45–60 second demo, reproduction, or trace walkthrough. Test at least three comparable videos before inferring an advantage.

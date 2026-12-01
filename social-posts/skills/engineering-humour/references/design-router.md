@@ -8,8 +8,10 @@ Use the existing [editorial design system](../../style-ref-editorial/references/
 | When the joke depends on… | Use… | Make the viewer notice… |
 |---|---|---|
 | A system's unexpected response | One scene with two short dialogue beats | The final reply after the confident setup |
+| A silenced or hidden constraint | One multi-actor single frame (foreground pitch + muted blocker) | Actor A promising an outcome while hiding or silencing Actor B/component |
 | Repeating an ineffective action | A short visual loop or accumulating stack | Inputs stay unchanged while effort grows |
 | An execution mismatch | An expectation/actual split with matching objects | The changed label and unchanged bottleneck |
+| Naive linear expectation versus messy reality | Straight-line top rail above a numbered winding path ([expectation-vs-reality spec](../../style-ref-editorial/references/expectation-vs-reality-path.md)) | Early confidence hitting real technical loops before the grounded turning point |
 | A failure appearing after a confident claim | An illustrated completion message and a contrasting test result | The evidence undercutting the claim |
 | Hidden state | A cutaway showing the cache or internal boundary | Why the old output survives the new deployment |
 | Accumulated delivery | An input/output timeline or holding container | Gradual work becoming one delayed output |
@@ -25,6 +27,7 @@ If a queue is the joke, draw a queue. If timing is the joke, show timing.
 - Use expressive poses or faces only when they add information. An unchanged response can be funnier than an elaborate character.
 - Keep one focal action and a clear reading order. Give the punchline space.
 - Retain quiet Madhan Kumar authorship. Do not reuse another creator's identity, artwork, or exact composition.
+- Never paste viral stock photo meme templates directly. Translate the staging and tension (e.g., optimistic pitch vs. muted constraint) into an original `style-ref-editorial` illustration.
 
 ## Choose the rendering method
 
