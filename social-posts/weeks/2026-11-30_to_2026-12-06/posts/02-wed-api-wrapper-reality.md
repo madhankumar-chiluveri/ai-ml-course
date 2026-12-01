@@ -1,6 +1,6 @@
 ---
 post_id: LI-029
-status: review
+status: scheduled
 intended_date: 2026-12-02
 scheduled_at: 2026-12-02T16:00:00+05:30
 instagram_scheduled_at: 2026-12-02T19:00:00+05:30
@@ -88,3 +88,8 @@ Check your HTTP, proxy, concurrency, and state boundaries before blaming the mod
 Save this map for your next AI backend review.
 
 #AIEngineering #BackendEngineering #Python #FastAPI #SystemDesign
+
+
+## Scheduling
+
+Buffer read-back confirmed automatic publishing on 2 December 2026: LinkedIn at 4 PM IST (post `6b0f0a2f9c02625c88514f2e`) and Instagram at 7 PM IST (post `6b0f0a322ede42a85ac69b5a`). Both captions, image, alt text, and times matched. Instagram AI-generated disclosure is enabled. The public image URL is pinned to media commit `b58ec593cc0562d42f68cdd2c1363b028b834309`; its downloaded SHA-256 matched the local file. No expiry is configured.
