@@ -30,6 +30,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-024 | It’s just a staging test | Community | A staging email agent still has access to a real recipient list | Fictional comic grounded in test isolation and the Amazon SES mailbox simulator | Phase 0.5 | 1 | scheduled |
 | LI-026 | The user hit Stop. The AI agent kept working. | Community | Ending chat updates can leave a background job running | Fictional comic grounded in an offline Python cancellation demo | Phase 0.3 | 1 | scheduled |
 | LI-028 | The agent is deployed. Where are its documents? | Community | A remote agent cannot access documents left on a laptop | Fictional comic; Docker bind-mount documentation | Phase 0.11 | 1 | scheduled |
+| LI-029 | It’s just an API wrapper. | Authority | Non-model HTTP, proxy, concurrency, cache, and SQL boundaries break AI endpoints | Phase 0 documented failure boundaries (NGINX, FastAPI, REST retries, SQL, Redis) | Phase 0.8 / 0.9 / 0.12 / 0.14 / 0.15 | 1 | review |
 
 ## AI Update candidates
 

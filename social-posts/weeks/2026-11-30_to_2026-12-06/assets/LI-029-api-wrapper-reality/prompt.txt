@@ -1,0 +1,32 @@
+Use case: infographic-diagram. Create one complete, high-resolution portrait editorial diagram on warm near-white paper (#FEFDFA) with thin crisp dark-ink (#100F0F) outlines, pastel fills, and generous outer margins on all four sides. Use the attached LI-008 image only as a color, typography, and finish style reference; create a completely original straight-rail-versus-winding-path composition with no characters or robots.
+
+Typography: clean normal-width editorial sans-serif with clear letter spacing, open counters, and distinct word gaps. Never use serif italics, condensed fonts, touching letters, or neon yellow highlighter bars. Every label must appear ONLY ONCE next to its numbered circle and be spelled exactly as written.
+
+Top section (~24% height):
+- Bold centered headline in #100F0F on two lines:
+  "How teams think"
+  "shipping an AI API works."
+  Place a soft rounded Butter (#FFF1B8) pill highlight behind "shipping an AI API".
+- Below the headline, draw one straight horizontal dark-ink (#100F0F) line connecting a small Sky (#DFF2FF) circle on the left (labeled below: "Call model API") to a small Mint (#DDF6E9) circle on the right (labeled below: "Ship to users").
+
+Divider: one thin quiet horizontal rule (#DAD8CE) with generous vertical breathing room.
+
+Bottom section (~66% height):
+- Bold centered subhead in #100F0F:
+  "How it actually goes."
+  Place a soft rounded Sky (#DFF2FF) pill highlight behind "actually".
+- Below the subhead, draw ONE continuous smooth undulating rollercoaster wave in dark ink (#100F0F) progressing strictly LEFT-TO-RIGHT across alternating peaks and valleys, ending in an upward arrow to node 10 on the right. Do NOT cross the line backward through numbered nodes so tracing the line sequentially strictly visits 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10 in exact numeric order.
+- Place 10 clearly numbered pastel circular nodes (1 through 10, thin #100F0F outline) strictly left-to-right along the wave, each with ONE concise 2-line label in open whitespace (never touching the curve, never duplicated):
+  - Node 1 (Sky #DFF2FF, far left): label below "Call model API"
+  - Node 2 (Mint #DDF6E9, peak 1): label above ONLY "Works on localhost"
+  - Node 3 (Rose #FFE2E8, valley 1): label below "Proxy buffers stream"
+  - Node 4 (Rose #FFE2E8, peak 2): label above "Sync call stalls loop"
+  - Node 5 (Rose #FFE2E8, valley 2): label below "429 retry storm"
+  - Node 6 (Lilac #ECE6FF, peak 3): label above "Add quick cache"
+  - Node 7 (Rose #FFE2E8, valley 3): label below "Stale replies leak"
+  - Node 8 (Rose #FFE2E8, peak 4): label above "SQL drops rows"
+  - Node 9 (Butter #FFF1B8, dip before final arrow, small clean line-drawn lightbulb icon just above the circle): label below "Fix boundaries first"
+  - Node 10 (Mint #DDF6E9, at the tip of the upward arrow on far right): label above "Reliable AI API"
+- Near the middle waves (around steps 3-5), add one restrained Plum (#7C3154) annotation "all non-model bugs" with a tiny curved plum pointer in empty whitespace.
+
+Footer: quiet small text "madvibe.ai" in the bottom-right corner (#575653). Keep generous #FEFDFA empty margin on left, right, top, and bottom. No dates, no extra labels, no logos.
