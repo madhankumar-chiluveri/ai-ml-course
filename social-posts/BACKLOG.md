@@ -31,7 +31,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-026 | The user hit Stop. The AI agent kept working. | Community | Ending chat updates can leave a background job running | Fictional comic grounded in an offline Python cancellation demo | Phase 0.3 | 1 | scheduled |
 | LI-028 | The agent is deployed. Where are its documents? | Community | A remote agent cannot access documents left on a laptop | Fictional comic; Docker bind-mount documentation | Phase 0.11 | 1 | scheduled |
 | LI-029 | It’s just an API wrapper. | Authority | Non-model HTTP, proxy, concurrency, cache, and SQL boundaries break AI endpoints | Phase 0 documented failure boundaries (NGINX, FastAPI, REST retries, SQL, Redis) | Phase 0.8 / 0.9 / 0.12 / 0.14 / 0.15 | 1 | scheduled |
-| LI-030 | Same API key. Only one leaked to the log. | Build proof | API keys in URL query strings land in default HTTP access logs | Offline Python 3.14 stdlib demo (Demo 5: 1 of 2 entries leaked) | Phase 0.7 | 1 | review |
+| LI-030 | Same API key. Only one leaked to the log. | Build proof | API keys in URL query strings land in default HTTP access logs | Offline Python 3.14 stdlib demo (Demo 5: 1 of 2 entries leaked) | Phase 0.7 | 1 | scheduled |
 
 ## AI Update candidates
 

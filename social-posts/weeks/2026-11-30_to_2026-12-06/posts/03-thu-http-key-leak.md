@@ -1,6 +1,6 @@
 ---
 post_id: LI-030
-status: review
+status: scheduled
 intended_date: 2026-12-03
 scheduled_at: 2026-12-03T17:00:00+05:30
 instagram_scheduled_at: 2026-12-03T19:00:00+05:30
@@ -20,6 +20,9 @@ asset: ../assets/LI-030-http-key-leak/LI-030-http-key-leak.png
 asset_source: ../assets/LI-030-http-key-leak/prompt.txt
 published_url:
 instagram_published_url:
+buffer_linkedin_post_id: 6b10f8f05b599d9ceaad1e3c
+buffer_instagram_post_id: 6b10f8f55b599d9ceaad209a
+media_commit: 943786a1631181a6ad93b06fcc0c5ed9a145c65e
 ---
 
 # Same API key. Only one leaked to the log.
