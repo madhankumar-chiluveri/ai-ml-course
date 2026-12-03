@@ -1,0 +1,37 @@
+Use case: infographic-diagram. Create one complete, high-resolution portrait editorial diagram on warm near-white paper (#FEFDFA) with crisp dark-ink (#100F0F) outlines, pastel fills, and generous outer margins on all four sides. Use the attached LI-008 image ONLY as a color, typography, and finish style reference; create a completely original vertical flow diagram with NO characters or robots.
+
+Typography: clean normal-width editorial sans-serif with clear letter spacing, open counters, and distinct word gaps, plus clean monospace type for HTTP paths and log lines. Never use serif italics, condensed fonts, or touching glyphs.
+
+Top section:
+- Bold centered headline in #100F0F on two lines:
+  "Same API key."
+  "Only one leaked to the log."
+  Three small subtle Plum (#7C3154) radiating accent ticks near the top-right of the headline.
+- Centered soft Sky (#DFF2FF) rounded pill below:
+  "Local Python HTTP server · 2 requests"
+
+Middle section (two wide stacked horizontal request cards):
+- Card 1 (Rose #FFE2E8 with thin #100F0F outline):
+  - Bold label: "1. Key in URL query"
+  - Monospace line: "GET /echo?api_key=sk-live-DEMO..."
+- Card 2 (Mint #DDF6E9 with thin #100F0F outline):
+  - Bold label: "2. Key in header"
+  - Monospace lines: "POST /echo" and "x-api-key: sk-live-DEMO..."
+- Routing arrows down into the Server access log box:
+  - Curved Plum (#7C3154) arrow from right edge of Card 1 to Row 1, with short plum label: "logs request line"
+  - Curved dark-ink (#100F0F) arrow from left edge of Card 2 through the left margin into Row 2.
+
+Lower proof section (one wide rounded box with thin #100F0F outline):
+- Header: "Server access log"
+- Row 1 (soft Rose #FFE2E8 strip):
+  Monospace: "\"GET /echo?api_key=sk-live-DEMO...&limit=10\" 200"
+  Plum (#7C3154) callout: "key logged (1 of 2)"
+- Row 2 (soft Mint #DDF6E9 strip):
+  Monospace: "\"POST /echo\" 200"
+  Dark-ink callout: "no key logged"
+
+Footer:
+- Bottom-left soft Butter (#FFF1B8) pill: "Local stdlib run · default request-line log"
+- Bottom-right quiet #575653 text: "madvibe.ai"
+
+Export workflow note: Generated natively at 896 x 1200 (3:4), padded on left and right paper margins to 960 x 1200 (4:5), exported to 2160 x 2700 PNG, and stripped of caBX metadata via prepare-png-upload.ps1.
