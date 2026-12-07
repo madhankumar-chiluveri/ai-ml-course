@@ -32,6 +32,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-028 | The agent is deployed. Where are its documents? | Community | A remote agent cannot access documents left on a laptop | Fictional comic; Docker bind-mount documentation | Phase 0.11 | 1 | scheduled |
 | LI-029 | It’s just an API wrapper. | Authority | Non-model HTTP, proxy, concurrency, cache, and SQL boundaries break AI endpoints | Phase 0 documented failure boundaries (NGINX, FastAPI, REST retries, SQL, Redis) | Phase 0.8 / 0.9 / 0.12 / 0.14 / 0.15 | 1 | scheduled |
 | LI-030 | Same API key. Only one leaked to the log. | Build proof | API keys in URL query strings land in default HTTP access logs | Offline Python 3.14 stdlib demo (Demo 5: 1 of 2 entries leaked) | Phase 0.7 | 1 | scheduled |
+| LI-032 | Why an AI SQL tool can double your total | Build proof | 1-to-many SQL JOIN fan-out doubles SUM aggregates without errors | Offline Python 3.14 + SQLite 3.50.4 run (Demo 6: 11,628 to 23,121 rows, 1.99x inflation, fixed by CTE) | Phase 0.14 | 1 | review |
 
 ## AI Update candidates
 

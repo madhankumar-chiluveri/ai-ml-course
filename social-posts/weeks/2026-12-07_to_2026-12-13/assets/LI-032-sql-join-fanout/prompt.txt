@@ -1,0 +1,30 @@
+Use case: infographic-diagram. Create one complete, high-resolution portrait editorial diagram on warm near-white paper (#FEFDFA) with crisp dark-ink (#100F0F) outlines, pastel fills, and generous outer margins on all four sides. Use the attached LI-008 and LI-027 images ONLY as color, typography, and finish style references; create a completely original vertical comparison diagram with NO characters, NO robots, NO logos.
+
+Typography: heavy bold normal-width sans-serif headline in #100F0F, clean readable sans-serif body text, crisp monospace for SQL/numbers. Clear letter and word spacing, open counters, zero touching glyphs, zero serif italics. Spell EVERY word and number EXACTLY as written below.
+
+Top section:
+- Centered bold headline on 2 lines:
+  "Why an AI SQL tool"
+  "can double your total"
+- Centered smaller body line below:
+  "The query returns zero errors. The number is 1.99× too high."
+- Centered rounded Sky (#DFF2FF) pill below:
+  "Local SQLite run · 50,000 invoices · 99,819 lines"
+
+Middle section (two wide rounded comparison cards with thin 2px #100F0F outline, well separated vertically):
+- Card 1 (Mint #DDF6E9 fill):
+  - Bold label: "Direct query on invoices"
+  - Monospace line: "11,628 rows  ->  SUM(amount) = 19,153,063.67"
+- Card 2 (Rose #FFE2E8 fill):
+  - Bold label: "After JOIN invoice_lines"
+  - Monospace line: "23,121 rows  ->  SUM(i.amount) = 38,097,049.22"
+- Below Card 2, a short curved Plum (#7C3154) pointer arrow pointing up to Card 2 with crisp Plum text:
+  "+18,943,985.55 overstated (1.99×) · 0 SQL errors"
+
+Lower takeaway pill centered above footer (Butter #FFF1B8 fill, thin #100F0F outline):
+"Plausible number. Silent SQL lie."
+
+Bottom footer below a thin horizontal #DAD8CE / #7C3154 rule:
+- Left: "madvibe.ai" (#575653)
+
+Export workflow note: Generated natively at 896 x 1200 (3:4) with `1 / 4` footer mark on the bottom-right from the initial 4-slide draft; seamlessly covered the `1 / 4` page mark with adjacent footer paper so the card stands alone, padded symmetrically by 32 px on left and right margins to 960 x 1200 (4:5), exported to 2160 x 2700 PNG, and verified clean of caBX metadata via prepare-png-upload.ps1.
