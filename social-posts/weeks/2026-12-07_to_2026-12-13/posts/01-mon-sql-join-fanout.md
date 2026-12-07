@@ -1,10 +1,16 @@
 ---
 post_id: LI-032
-status: review
+status: scheduled
 intended_date: 2026-12-07
 scheduled_at: 2026-12-07T22:00:00+05:30
 instagram_scheduled_at: 2026-12-07T19:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-07
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b163cbd1a952c2c384ff143
+buffer_instagram_post_id: 6b163cb7c54b0ff2c986fe5c
+media_commit: ad5ee6a57668e2df1b9fe253878d4a16f5235047
 pillar: build_proof
 format: single_image
 instagram_format: single_image
@@ -24,6 +30,7 @@ instagram_published_url:
 
 # Why an AI SQL tool can double your total
 
+- **Schedule:** Buffer read-back confirmed automatic publishing on 7 December 2026 at 7 PM IST on Instagram and 10 PM IST on LinkedIn. Both captions, image, and alt text match; Instagram AI-generated disclosure is enabled. The public image is pinned to the media commit above, has no configured expiry, and its downloaded SHA-256 matched the local file (`92F77DC27547827B1181B5E195C24C9A7FFED02E60706891C341A5754830675A`).
 - [Shared 2160 × 2700 proof diagram](../assets/LI-032-sql-join-fanout/LI-032-sql-join-fanout.png) and [generation prompt](../assets/LI-032-sql-join-fanout/prompt.txt).
 - **Image:** Generated natively at 896 × 1200 (3:4), cleanly patched over the draft `1 / 4` footer mark with adjacent paper pixels after follow-up slide generation hit `RESOURCE_EXHAUSTED` (HTTP 429, reset ~15:18 IST), padded symmetrically by 32 px on left and right margins to 960 × 1200 (4:5), and exported at 2160 × 2700 PNG; enlargement adds no image detail. Verified through `prepare-png-upload.ps1` with zero `caBX` chunk and identical decoded pixels (`SHA-256: FAC0BF953B0473443C0080DD62A4753E180A60A4E0094C230577A6151AABCE85`).
 - **Alt text:** Editorial proof diagram on warm paper titled "Why an AI SQL tool can double your total" with subhead "The query returns zero errors. The number is 1.99× too high." A Sky pill reads "Local SQLite run · 50,000 invoices · 99,819 lines." A Mint card labeled "Direct query on invoices" shows "11,628 rows → SUM(amount) = 19,153,063.67." Below it, a Rose card labeled "After JOIN invoice_lines" shows "23,121 rows → SUM(i.amount) = 38,097,049.22." A curved Plum arrow points up to the Rose card with "+18,943,985.55 overstated (1.99×) · 0 SQL errors." A Butter pill reads "Plausible number. Silent SQL lie." Bottom left reads "madvibe.ai."
