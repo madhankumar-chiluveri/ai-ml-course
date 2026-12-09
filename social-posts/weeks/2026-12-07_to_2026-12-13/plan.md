@@ -13,7 +13,7 @@ Ground early-week posts in high-signal, previously uncovered Phase 0 failure mod
 | Day | Post ID and file | Pillar | Format | Goal | Status |
 |---|---|---|---|---|---|
 | Mon 7 | [LI-032 — Why an AI SQL tool can double your total](posts/01-mon-sql-join-fanout.md) | `build_proof` | Shared single-image proof diagram | Saves (LI & IG) | Scheduled and verified; IG 7 PM and LI 10 PM IST |
-| Wed 9 | [LI-033 — Turn a wrong SQL answer into your first agent eval](posts/02-wed-first-agent-eval.md) | `authority` | LinkedIn document and Instagram carousel | Saves (LI & IG) | Ready for review. Proposed slots are LI 4 PM and IG 6 PM IST. |
+| Wed 9 | [LI-033 — Turn a wrong SQL answer into your first agent eval](posts/02-wed-first-agent-eval.md) | `authority` | LinkedIn document and Instagram carousel | Saves (LI & IG) | Automatically scheduled in Buffer and verified. LI 4 PM and IG 6 PM IST. |
 
 ## Retrospective
 

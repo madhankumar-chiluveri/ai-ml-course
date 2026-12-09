@@ -1,10 +1,17 @@
 ---
 post_id: LI-033
-status: review
+status: scheduled
 intended_date: 2026-12-09
 scheduled_at: 2026-12-09T16:00:00+05:30
 instagram_scheduled_at: 2026-12-09T18:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-09
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b18e83603621d50716fc460
+buffer_instagram_post_id: 6b18e83694ff62185644bcbf
+media_commit: 56fe689da3ddd8339fddff38d495797d995e1cd7
+media_expiry: no expiry configured for the GitHub source URLs
 pillar: authority
 content_series: ai_update
 format: document
@@ -24,7 +31,9 @@ asset_source: ../assets/LI-033-first-agent-eval/prompts.md
 
 [LinkedIn PDF](../assets/LI-033-first-agent-eval/LI-033-first-agent-eval.pdf) · [ImageGen prompts](../assets/LI-033-first-agent-eval/prompts.md)
 
-Proposed slots for review are 4 PM IST on LinkedIn and 6 PM IST on Instagram.
+Buffer read-back confirmed automatic publishing on December 9, 2026 at 4 PM IST on LinkedIn and 6 PM IST on Instagram. Both captions matched. Instagram retained all four images in order, their alt text, and the AI-generated disclosure. LinkedIn retained the document title and cover.
+
+The five anonymous GitHub downloads and their Buffer-hosted copies matched the local SHA-256 hashes. Buffer's uploaded document reported four pages and generated a cover that matches slide 1. The scheduled post response reported zero in its page-count field and pointed to the same verified four-page PDF.
 
 The four ImageGen originals are 1122 × 1402. The Instagram exports are 2160 × 2700 and retain the original composition.
 

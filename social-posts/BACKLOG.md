@@ -45,7 +45,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-023 | The AI budget meeting | Authority | Use a meme to explain the gap between token rates and the cost per coding attempt | Cognition FrontierCode 2.0 and first-party API prices, checked 18 November 2026 | scheduled |
 | LI-027 | Frostbite: how AI agents designed a CPU | Authority | Explain the shared specification and pre-silicon evidence limit | Architect Labs, 18 November 2026 | scheduled |
 | LI-031 | Amazon Ergo: what "open weights" means at 1.1T parameters | Authority | Separate cluster-scale weight footprints (~626 GB+) and custom MaaS license terms from managed Bedrock claims | AboutAmazon & Hugging Face Amazon-FMR/Ergo, 1 December 2026 (direct primary-page verification pending) | brief |
-| LI-033 | Turn a wrong SQL answer into your first agent eval | Authority | Use a SQL failure to explain how to check an agent’s final answer against a known total | Google and Kaggle course announcement, 7 December 2026, and replay of the saved LI-032 query outputs | review |
+| LI-033 | Turn a wrong SQL answer into your first agent eval | Authority | Use a SQL failure to explain how to check an agent’s final answer against a known total | Google and Kaggle course announcement, 7 December 2026, and replay of the saved LI-032 query outputs | scheduled |
 
 ## Approved standalone explainers
 
