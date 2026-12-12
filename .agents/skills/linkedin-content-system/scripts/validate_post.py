@@ -15,7 +15,6 @@ from typing import Any
 REQUIRED_FIELDS = (
     "post_id",
     "status",
-    "scheduled_at",
     "timezone",
     "pillar",
     "format",
@@ -37,6 +36,7 @@ ALLOWED_STATUSES = {
 ALLOWED_PILLARS = {"authority", "build_proof", "narrative", "community", "product"}
 ALLOWED_FORMATS = {"text", "single_image", "document", "carousel", "video", "poll"}
 FINAL_STATUSES = {"review", "scheduled", "published", "measured", "archived"}
+SCHEDULE_TIMESTAMP_STATUSES = {"scheduled", "published", "measured"}
 PATH_FIELDS = ("research", "course_source")
 
 AI_TELL_PATTERNS = (
@@ -169,6 +169,8 @@ def validate_one(path: Path) -> dict[str, Any]:
         )
 
     scheduled_at = metadata.get("scheduled_at", "")
+    if status in SCHEDULE_TIMESTAMP_STATUSES and not scheduled_at:
+        result["errors"].append(issue("error", "required-field", "Missing required frontmatter field: scheduled_at."))
     if scheduled_at:
         try:
             parsed = datetime.fromisoformat(scheduled_at.replace("Z", "+00:00"))

@@ -1,0 +1,18 @@
+Use case: illustration-story
+Asset type: complete, polished 4:5 portrait single-image social meme. Two equal, filled horizontal panels with a crisp ink divider exactly halfway down. Full bleed with safe margins for all text. Render as close to 2160 × 2700 as the tool supports.
+
+Input image: use the supplied Mad portrait for the engineer's identity only. Preserve the warm brown skin, swept dark hair, strong brows, short beard and moustache, and facial likeness. Dress him in a relaxed deep-indigo crewneck, a natural office look. Same person, proportions, laptop, and small desk in both panels.
+
+Style: original editorial comic in Madhan's warm-paper style. Near-white paper #FEFDFA, ink #100F0F, clear dark contours, soft styled pastel fills, restrained plum #7C3154. Pastel sky and mint in the setup, pale lilac and rose in the punchline. Editorial linework and subtle paper texture. No company logos or actual software UI. Normal-width bold sans-serif, visible word gaps, large clear dialogue. Compose all lettering directly in the image.
+
+Top panel: large title at upper left reads exactly “Before lunch”. Mad is seated at the desk on the lower left, leaning toward an open laptop on the right with a small, satisfied smile and a hand lightly resting near the keyboard. A large, clean, compact reply bubble above the laptop, with a small tail pointing to the open laptop screen, contains two exact lines:
+Claude Code
+Found the bug.
+A mint sticky note is propped at the front of the laptop with a simple ink checkmark and no words. A small office plant and half-full coffee cup locate the scene. Use light daylight.
+
+Bottom panel: large title at upper left reads exactly “After lunch”. Return to the same desk and laptop in the same camera angle. Mad looks at the screen with wide eyes and one raised eyebrow. He holds the same mint checkmark note up to the laptop with one natural hand, as if presenting evidence. A larger reply bubble above the laptop, with a tail pointing to its screen, contains:
+Claude Code
+First, let's find the bug.
+Use cool lilac and a little rose around the reply, keep the note mint for continuity. A quiet credit “madvibe.ai” appears once on the bottom right, within the safe margins.
+
+Keep dialogue bubbles away from faces and lettering readable at 360 px wide. Keep all text horizontal, no extra words, no printed timestamps or window chrome, no fake screenshot. Keep the second reply as the final beat. Make laptop geometry believable and keep any screen content on the inner display. Ensure natural shoulders, arms and hands. Each frame is a complete scene.
