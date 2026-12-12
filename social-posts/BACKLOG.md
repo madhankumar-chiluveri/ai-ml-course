@@ -47,12 +47,13 @@ deferred means the topic is valid but outside the active course phase.
 | LI-031 | Amazon Ergo: what "open weights" means at 1.1T parameters | Authority | Separate cluster-scale weight footprints (~626 GB+) and custom MaaS license terms from managed Bedrock claims | AboutAmazon & Hugging Face Amazon-FMR/Ergo, 1 December 2026 (direct primary-page verification pending) | brief |
 | LI-033 | Turn a wrong SQL answer into your first agent eval | Authority | Use a SQL failure to explain how to check an agent’s final answer against a known total | Google and Kaggle course announcement, 7 December 2026, and replay of the saved LI-032 query outputs | scheduled |
 
-## Approved standalone explainers
+## Approved standalone posts
 
 | ID | Working idea | Pillar | Audience problem | Source / evidence | Status |
 |---|---|---|---|---|---|
 | LI-018 | The model fits. Why is it still slow? | Authority | Memory capacity is mistaken for inference speed | User-selected GPU explainer, NVIDIA memory hierarchy and inference guides; source analysis, no benchmark | scheduled |
 | LI-025 | How AWS checked its AI-written emulator | Authority | How to verify code written by agents against an existing system | AWS SQS fidelity test and v1.0.322 release score | scheduled |
+| LI-034 | Claude Code after lunch | Community | A resumed coding session can repeat work when earlier reasoning is dropped | Fictional meme based on Anthropic's April 2026 Claude Code postmortem | scheduled |
 
 ## Deferred until their course phase is active
 
