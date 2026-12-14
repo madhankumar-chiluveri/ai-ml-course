@@ -1,0 +1,34 @@
+Use case: infographic-diagram
+Asset type: One finished portrait 4:5 editorial proof card for a LinkedIn and Instagram feed, with the final typography composed directly in the image.
+
+Make an original, design-led technical illustration. Warm near-white paper (#FEFDFA), black ink (#100F0F), a restrained plum annotation (#7C3154), and soft Rose, Mint, Sky and Lilac surfaces. Set a large normal-width bold sans-serif headline and use clean sans-serif labels and monospaced code. Use generous tracking, line spacing, and a safe outer margin on all sides. Keep all text readable at 360 px feed width. Use a portrait 4:5 canvas if available, and keep content in a centered 4:5-safe area with ample flat paper at the perimeter for aspect normalization.
+
+Make the enlarged quoted and bare values the focal point. Under the header, build two aligned vertical traces. Each trace has a small label, a large value, a short vertical arrow, the Python result, and a retail stock status tag. Use the same geometry in both traces to expose the difference in the first row. The left trace has rose surfaces and a rose stock tag. The right has mint surfaces and a mint stock tag. Use one small understated retail-tag line icon per trace if it helps communicate the status label. Keep type well clear of the outlines. Below the diagram, use a simple full-width pale lilac note with a slim plum side rule. No characters, imitation terminal windows, gradients, decorative numbering, or filler.
+
+Render only the following exact copy. Double quotes are literal where shown. Use ASCII double quotes on the JSON string value, paired and prominent. The JSON boolean has no quotes. Python True and False have capital initial letters. Never add punctuation to the JSON values. Do not add or duplicate any text.
+
+Header, left aligned:
+How "false" became
+"In stock"
+
+Small context line:
+Offline Python demo · in_stock
+
+Left trace, top to bottom:
+JSON STRING
+"false"
+bool() → True
+In stock
+
+Right trace, top to bottom:
+JSON BOOLEAN
+false
+bool() → False
+Out of stock
+
+Lilac note, two lines:
+Pydantic StrictBool
+Rejects "false". Accepts false.
+
+Small credit:
+madvibe.ai
