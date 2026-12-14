@@ -1,8 +1,17 @@
 ---
 post_id: LI-035
-status: review
+status: scheduled
 intended_date: 2026-12-14
+scheduled_at: 2026-12-14T22:00:00+05:30
+instagram_scheduled_at: 2026-12-14T19:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-14
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b1f707b4e5641fbcc02ab91
+buffer_instagram_post_id: 6b1f707b4e5641fbcc02ab93
+media_commit: 59de6d5d554467bd1d42a118e2eea1f38a198313
+media_expiry: no expiry configured for the GitHub source URLs
 pillar: authority
 format: document
 instagram_format: carousel
@@ -21,6 +30,10 @@ asset_source: ../assets/LI-035-ai-first-checks/prompts.md
 # Smoke, sanity, regression, and AI-first checks
 
 [LinkedIn PDF](../assets/LI-035-ai-first-checks/LI-035-ai-first-checks.pdf) · [Generation prompts](../assets/LI-035-ai-first-checks/prompts.md)
+
+Buffer confirmed automatic publishing on 14 December 2026 at 7 PM IST on Instagram and 10 PM IST on LinkedIn. Both captions matched. Instagram retained all five slides in order, their alt text, and the AI-generated disclosure. LinkedIn retained the document title and cover.
+
+All six GitHub and Buffer downloads matched the local SHA-256 hashes. The Buffer upload reported five PDF pages, and its cover matched slide 1. The scheduled post reports zero in its page-count field and references the same verified PDF.
 
 The five native images were generated via Antigravity `image-generator` (`generate_image`, powered by Nano Banana; the tool does not expose a model-version selector to confirm Nano Banana 3 explicitly) at 864 × 1152 (`3:4`), seamlessly padded with sampled warm-paper border pixels to 924 × 1155 (`4:5`), and exported as 2160 × 2700 lossless PNGs (`slide-01.png` through `slide-05.png`) with zero `caBX` metadata chunks, plus a 5-page `540 × 675` pt LinkedIn PDF.
 

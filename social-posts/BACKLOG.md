@@ -54,7 +54,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-018 | The model fits. Why is it still slow? | Authority | Memory capacity is mistaken for inference speed | User-selected GPU explainer, NVIDIA memory hierarchy and inference guides; source analysis, no benchmark | scheduled |
 | LI-025 | How AWS checked its AI-written emulator | Authority | How to verify code written by agents against an existing system | AWS SQS fidelity test and v1.0.322 release score | scheduled |
 | LI-034 | Claude Code after lunch | Community | A resumed coding session can repeat work when earlier reasoning is dropped | Fictional meme based on Anthropic's April 2026 Claude Code postmortem | scheduled |
-| LI-035 | Smoke, sanity, regression, and AI-first checks | Authority | Deterministic checks pass while probabilistic, retrieval, tool-contract, and injection failures slip into production | Phase 0.5 pytest baseline plus Anthropic agent evals guide (Jan 2026) and OWASP LLM Top 10 (2025) | review |
+| LI-035 | Smoke, sanity, regression, and AI-first checks | Authority | Deterministic checks pass while probabilistic, retrieval, tool-contract, and injection failures slip into production | Phase 0.5 pytest baseline plus Anthropic agent evals guide (Jan 2026) and OWASP LLM Top 10 (2025) | scheduled |
 
 ## Deferred until their course phase is active
 
