@@ -1,0 +1,19 @@
+---
+week_start: 2026-12-14
+week_end: 2026-12-20
+timezone: Asia/Kolkata
+status: planning
+theme: Classical software checks plus AI-first verification boundaries
+---
+
+# Week plan — 14–20 December 2026
+
+Open the week with an actionable verification stack connecting classical deterministic checks (smoke, sanity, regression, contract) to AI-first evals, consistency, grounding, security, and run-budget gates.
+
+| Day | Post ID and file | Pillar | Format | Goal | Status |
+|---|---|---|---|---|---|
+| Mon 14 | [LI-035 — Smoke, sanity, regression, and AI-first checks](posts/01-mon-ai-first-checks.md) | `authority` | LinkedIn document (5-page PDF) and Instagram carousel (5 × 2160 × 2700 PNGs) | Saves (LI & IG) | Review ready; proposed Monday slots IG 7 PM and LI 10 PM IST (unscheduled) |
+
+## Retrospective
+
+Record brief qualitative findings after the 72-hour window. Store raw metrics in [`../../data/post-timing-snapshots.csv`](../../data/post-timing-snapshots.csv).
