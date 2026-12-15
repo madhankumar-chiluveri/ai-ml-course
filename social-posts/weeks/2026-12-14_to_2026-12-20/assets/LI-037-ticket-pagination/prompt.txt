@@ -1,0 +1,27 @@
+Generated with the built-in ImageGen tool.
+
+Use case: infographic-diagram.
+Create one finished portrait 4:5 social card, usable on LinkedIn and Instagram, at the highest available native resolution. Compose the complete image, including all final copy. Use an original editorial composition. Near-white warm paper (#FEFDFA), a bold black normal-width editorial sans-serif headline, readable work-sans-style labels, pastel diagram surfaces, thin ink outlines, and very restrained plum annotation. Make the image crisp and typeset, with open letter spacing, a broad outer margin, and no text touching arrows or outlines. Keep all labels easily legible at 360 pixels wide. No people or mascots. No decorative badges, gradients, fake UI, terminal screenshots, dates, or added copy.
+
+Verbatim headline on two left-aligned lines:
+“The AI found 3 tickets.”
+“There were 5.”
+
+Directly underneath, a small but strongly legible plum subhead:
+“Python demo with mock tickets”
+
+Use two horizontally stacked comparison rows, so each has the full card width for large labels. Start the rows at the same horizontal alignment. Use simple editorial line icons and subtle pastel fills. Avoid hand-drawn lettering. Keep the following text verbatim and place each item on its own label. Straight connector arrows run between objects, never through copy.
+
+Row 1 heading: “Stopped after page 1”
+Row 1 sequence: a sky document tile labeled “Page 1: 3 tickets” and “Next page available” connects to a muted rose result tile labeled “3 found so far”.
+Row 2 heading: “Read both pages”
+Row 2 sequence: a sky document tile labeled “Page 1: 3 tickets” connects to a lilac document tile labeled “Page 2: 2 tickets”, which connects to a mint result tile labeled “5 open tickets”.
+Make the diagram and the arrow direction unambiguous. Only the second row includes page 2. Use labels as well as color to distinguish partial and complete outcomes. There are no more pages after page 2.
+
+At the bottom, left-align this short takeaway in clear plum:
+“Report a partial count if more pages remain.”
+
+Place this exact credit on a quiet footer line:
+“madvibe.ai”
+
+Render text without surrounding quotation marks. Do not add any text, counts, duplicate labels, panels, or objects beyond the requested content. Leave a comfortable bottom margin.
