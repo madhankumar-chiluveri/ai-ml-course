@@ -34,7 +34,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-030 | Same API key. Only one leaked to the log. | Build proof | API keys in URL query strings land in default HTTP access logs | Offline Python 3.14 stdlib demo (Demo 5: 1 of 2 entries leaked) | Phase 0.7 | 1 | scheduled |
 | LI-032 | Why an AI SQL tool can double your total | Build proof | 1-to-many SQL JOIN fan-out doubles SUM aggregates without errors | Offline Python 3.14 + SQLite 3.50.4 run (Demo 6: 11,628 to 23,121 rows, 1.99x inflation, fixed by CTE) | Phase 0.14 | 1 | scheduled |
 | LI-036 | How “false” became “In stock” | Build proof | Converting a string to a boolean can flip a shopping assistant's stock label | Offline Python and Pydantic demo comparing the JSON string and boolean | Phase 0.3 | 1 | scheduled |
-| LI-037 | The AI found 3 tickets. There were 5. | Build proof | A ticket assistant can report a partial page count as the total | Offline Python demo with five mock tickets across two pages | Phase 0.8 | 1 | review |
+| LI-037 | The AI found 3 tickets. There were 5. | Build proof | A ticket assistant can report a partial page count as the total | Offline Python demo with five mock tickets across two pages | Phase 0.8 | 1 | scheduled |
 
 ## AI Update candidates
 
