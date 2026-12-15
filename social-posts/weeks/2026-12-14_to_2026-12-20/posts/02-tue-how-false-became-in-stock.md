@@ -1,8 +1,20 @@
 ---
 post_id: LI-036
-status: review
+status: scheduled
 intended_date: 2026-12-15
+scheduled_at: 2026-12-15T16:00:00+05:30
+instagram_scheduled_at: 2026-12-15T19:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-15
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b20b1538f61f5c2da4c0036
+buffer_instagram_post_id: 6b20b171de170f7913c77bd8
+buffer_media_asset_id: 6b20b0a15d25bee84e65234c
+media_host: Buffer
+media_url: https://buffer-media-uploads.s3.amazonaws.com/6ae187bda9c35b2c815e7173/6b20b0a15d25bee84e65234c
+media_expiry: No expiry parameter in the Buffer source URL
+local_package_commit: f1ebffe2c119f8e89fb60716eadf0b1e3efd13d0
 pillar: build_proof
 format: single_image
 instagram_format: single_image
@@ -21,6 +33,10 @@ asset_source: ../assets/LI-036-stock-boolean/prompt.txt
 # How “false” became “In stock”
 
 [Shared image](../assets/LI-036-stock-boolean/LI-036-stock-boolean.png) · [Generation prompt](../assets/LI-036-stock-boolean/prompt.txt)
+
+Buffer read-back confirmed automatic publishing on December 15 at 4 PM IST on LinkedIn and 7 PM IST on Instagram. Both posts retained their caption, image and alt text. Instagram retained its AI-generated disclosure.
+
+The public Buffer image matched the approved local PNG byte for byte. SHA-256 `C5857F3ADF9A9C4B1BF8A698172D200FCC3CB1EC1A5722C9182CFA98D357CD9B`.
 
 The AI-generated card was rendered at 1122 × 1402 and resampled to a 2160 × 2700 PNG. The layout and labels were checked at 360 px feed width.
 
