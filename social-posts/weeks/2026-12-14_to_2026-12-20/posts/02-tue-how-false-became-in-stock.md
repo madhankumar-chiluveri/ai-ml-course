@@ -14,7 +14,7 @@ buffer_media_asset_id: 6b20b0a15d25bee84e65234c
 media_host: Buffer
 media_url: https://buffer-media-uploads.s3.amazonaws.com/6ae187bda9c35b2c815e7173/6b20b0a15d25bee84e65234c
 media_expiry: No expiry parameter in the Buffer source URL
-local_package_commit: f1ebffe2c119f8e89fb60716eadf0b1e3efd13d0
+media_commit: f1ebffe2c119f8e89fb60716eadf0b1e3efd13d0
 pillar: build_proof
 format: single_image
 instagram_format: single_image
@@ -36,7 +36,7 @@ asset_source: ../assets/LI-036-stock-boolean/prompt.txt
 
 Buffer read-back confirmed automatic publishing on December 15 at 4 PM IST on LinkedIn and 7 PM IST on Instagram. Both posts retained their caption, image and alt text. Instagram retained its AI-generated disclosure.
 
-The public Buffer image matched the approved local PNG byte for byte. SHA-256 `C5857F3ADF9A9C4B1BF8A698172D200FCC3CB1EC1A5722C9182CFA98D357CD9B`.
+The public Buffer image and the commit-pinned GitHub copy matched the approved local PNG byte for byte. SHA-256 `C5857F3ADF9A9C4B1BF8A698172D200FCC3CB1EC1A5722C9182CFA98D357CD9B`. [GitHub artwork](https://raw.githubusercontent.com/madhankumar-chiluveri/ai-ml-course/f1ebffe2c119f8e89fb60716eadf0b1e3efd13d0/social-posts/weeks/2026-12-14_to_2026-12-20/assets/LI-036-stock-boolean/LI-036-stock-boolean.png)
 
 The AI-generated card was rendered at 1122 × 1402 and resampled to a 2160 × 2700 PNG. The layout and labels were checked at 360 px feed width.
 
