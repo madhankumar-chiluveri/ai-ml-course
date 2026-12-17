@@ -1,0 +1,25 @@
+Use case: illustration-story.
+Asset type: One finished vertical 4:5 editorial illustration for the LinkedIn and Instagram feed. Aim for 2160 × 2700 pixels if supported. Keep the main content comfortably inside the edges for an exact 4:5 export.
+
+The supplied Mad portrait is an identity reference. Preserve his recognizable wavy dark hair, warm brown skin, moustache and short beard. Use an everyday deep navy overshirt over a cream T-shirt for this scene.
+
+Illustrate a routine evening at home in India. Mad has just tried to book a train ticket and checks his smartphone with a restrained, puzzled expression. Show him waist up in a three-quarter view in front of a modest tabletop with a small packed navy travel bag beside him. Give him one relaxed hand holding the phone at reading distance, with its back naturally facing the viewer, and one other visible hand resting naturally on the travel bag. His eyes are on his phone. The bag establishes that the trip matters. Keep background detail understated.
+
+Original Ink Notes editorial art direction. Near-white warm paper #FEFDFA, strong black #100F0F type, confident fine ink outlines, soft hand-painted pastel shading, rich navy fabric, warm skin, and gentle texture confined to the human scene. The visual should feel like a polished editorial magazine illustration, composed with natural proportions, deliberate negative space, clean alignment and a single focal scene.
+
+Composition: Set a left-aligned two-part headline in a heavy, normal-width humanist sans-serif across the top quarter, with open counters and visible letter spacing. Below the headline, draw Mad and the travel bag, staged to the left. To the right or lower right, put two large clean illustrated notification cards stacked vertically, joined to the action with a subtle visual cue. Use pale blue for the bank and pale rose for the railway, outlined with thin ink. Give each card its own small simple icon and put the source and status on separate lines, with the status bolder. Show the blue card before the rose card. Quiet plum credit at the foot. Use clear and testable contrast, broad margins, and text large enough to read at a 360 px feed width.
+
+Render exactly the following text, verbatim. The headline can use additional line breaks if needed. Do not add quotation marks or other text.
+
+The money left my account.
+Where’s my train ticket?
+
+Bank
+Amount debited
+
+Railway
+Ticket not booked
+
+madvibe.ai
+
+The cards are editorial callouts, not replicas of real apps. No company or rail logos, currency amounts, transaction IDs, account details, filler text, fake timestamps, outlines around lettering, watermark other than the supplied credit, or other people. Check spelling and punctuation, clear finger anatomy, and a realistic phone grip. Output the finished social illustration with all final type already composed in the image.
