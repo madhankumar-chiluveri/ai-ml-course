@@ -36,6 +36,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-036 | How “false” became “In stock” | Build proof | Converting a string to a boolean can flip a shopping assistant's stock label | Offline Python and Pydantic demo comparing the JSON string and boolean | Phase 0.3 | 1 | scheduled |
 | LI-037 | The AI found 3 tickets. There were 5. | Build proof | A ticket assistant can report a partial page count as the total | Offline Python demo with five mock tickets across two pages | Phase 0.8 | 1 | scheduled |
 | LI-038 | The money left my account. Where’s my train ticket? | Community | A travel assistant can mistake a debit for a completed booking | IRCTC payment alert and Rail Connect failed-transaction guide | Phase 0.8 | 1 | scheduled |
+| LI-039 | If developer tools could talk | Community | A success signal can hide a repeated charge, a slow step, or a flaky test | Fictional satire grounded in HTTP retry semantics and pytest guidance | Phase 0.5 / 0.7 / 0.8 | 1 | scheduled |
 
 ## AI Update candidates
 

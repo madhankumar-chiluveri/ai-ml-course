@@ -1,10 +1,20 @@
 ---
 post_id: LI-039
-status: review
+status: scheduled
 intended_date: 2026-12-25
 scheduled_at: 2026-12-25T15:00:00+05:30
 instagram_scheduled_at: 2026-12-25T19:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-20
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b281cac544619e1602b1688
+buffer_instagram_post_id: 6b281cabcdca2b4c2aa2e8bf
+buffer_linkedin_media_asset_id: 6b281c707d05501a253c934b
+buffer_instagram_media_asset_ids: [6b281c71be1551a467d4593f, 6b281c713bc763acbf48959c, 6b281c70be1551a467d4593d, 6b281c71be1551a467d45940]
+media_host: Buffer
+media_expiry: The verified Buffer media URLs have no expiry parameter.
+local_media_commit: e3d28af98eea3174205d175de6d30eaf6b6dee5d
 pillar: community
 format: document
 instagram_format: carousel
@@ -23,6 +33,12 @@ asset_source: ../assets/LI-039-developer-tools/prompts.md
 # If developer tools could talk
 
 [LinkedIn document](../assets/LI-039-developer-tools/LI-039-developer-tools.pdf) · [Generation prompts](../assets/LI-039-developer-tools/prompts.md)
+
+Buffer confirmed automatic publishing on 25 December 2026 at 3 PM IST on LinkedIn and 7 PM IST on Instagram. Both saved captions matched. Instagram retained four ordered slides, their alt text, and the AI-generated disclosure. LinkedIn retained the document title and cover.
+
+All five Buffer downloads matched the local SHA-256 hashes. The uploaded document reports four pages. The scheduled LinkedIn record reports zero in its page-count field and references the same verified PDF.
+
+The built-in image tool produced 1122 × 1402 images. The final PNGs were resampled to 2160 × 2700 and checked at 360 px feed width. Buffer hosts the media directly. The GitHub push requires sign-in.
 
 ## Instagram slides and alt text
 
