@@ -1,0 +1,58 @@
+Model: Nano Banana (generate_image subagent)
+Native output: source/generated-native.jpg (864 x 1152, 3:4 JPEG — closest vertical ratio to 4:5 in generate_image enum)
+Final export: LI-040-ai-mentor-reversal.png (2160 x 2700, 4:5 PNG; two equal 1974 x 1314 anime panels framed inside #FEFDFA warm paper with 3 px #1E1D1B ink panel borders, 93 px side margins, 24 px top/gutter/bottom margins; panel 1 cropped 0..575, panel 2 cropped 577..1152 to remove 2 px seam bleed; Lanczos resampled; metadata-checked with prepare-png-upload.ps1 — zero caBX chunks present)
+
+--- V1 PROMPT (AspectRatio: 3:4, ImageName: software_engineers_ai_anime_meme) ---
+A high-budget theatrical Japanese anime film-style vertical two-panel meme illustration (inspired by Makoto Shinkai, Ufotable, and Studio Ghibli cel shading, lush hand-painted backgrounds, expressive lighting, subtle film bloom, and rich atmospheric depth). 100% original human and sci-fi martial-arts automaton character designs; strictly NO animal characters, NO pandas, NO snow leopards, NO Kung Fu Panda resemblance, and NO extra watermarks.
+
+COMPOSITION:
+The vertical image is divided straight across the EXACT horizontal center (50% top half, 50% bottom half) into TWO stacked equal-height horizontal cinematic panels separated by a crisp, hard, edge-to-edge horizontal cut directly between them, with zero white gutter, zero outer border frame, and sharp corners.
+
+TOP PANEL (top 50% — warm golden mentorship interior):
+Setting: A warm sunlit traditional wooden martial-arts dojo interior with honey-amber hardwood plank floors, ochre-terracotta plaster walls, warm diagonal golden sunbeams cutting through floating dust motes, a softly blurred reddish-brown floor cushion in a shadowed left alcove, and a hanging vertical calligraphy scroll partially visible on the far upper-right wall. Rich warm palette of golden-amber, rust, burnt umber, and cream.
+Characters & Poses:
+- Left-center: An elderly East/South-Asian human martial-arts master (sensei) with silver-white hair tied in a neat small topknot, trimmed short white mustache and beard, expressive kind eyes, wearing a traditional deep rust-terracotta layered martial-arts robe with a cream inner collar and dark charcoal-brown obi waist sash. He stands taller than the tiny apprentice, leaning slightly forward with a gentle, proud, fond smile looking warmly down to his right. His left arm hangs naturally near his waist sash, and his right arm extends gently around the back of the tiny apprentice with a natural five-fingered hand resting affectionately on the apprentice's far shoulder (clean, accurate human anatomy).
+- Right-center: A tiny, adorable, knee-to-waist-high rounded anime AI apprentice robot/spirit with smooth warm ivory-ceramic face and body, big joyful glowing golden-amber eyes, a happy smiling crescent visor expression, wearing a distinctive dark-indigo cloth headband with two tiny short glowing accent fins on the sides, a small dark-charcoal sleeveless apprentice vest with a cream waist wrap, and tiny forearm wraps. He looks joyfully up at the sensei with little curled fists at waist level.
+Text in TOP PANEL (crisp, bold, normal-width white sans-serif font with a clean thin black outline and soft black drop shadow, generous letter and word spacing, no touching letters):
+- Center-left across the sensei's lower chest and robe (two stacked centered lines):
+"Software"
+"Engineers"
+- Right beside/above the tiny apprentice robot (one line):
+"AI"
+No other text in the top panel.
+
+BOTTOM PANEL (bottom 50% — cold stormy outdoor confrontation & massive scale reversal):
+Setting: A cold, overcast high-altitude cliffside wooden walkway and stairs with a dark wet timber railing running diagonally from the bottom-left toward the center background, a tall dark wooden pillar on the far left edge, and jagged misty slate-blue mountain peaks receding into heavy swirling fog behind them. Stark cool palette of slate blue, icy cyan-gray, steel gray, deep charcoal, and cold shadow.
+Characters & Poses:
+- Lower-left: The EXACT SAME elderly human sensei seen in three-quarter rear-side profile looking upward toward the giant warrior. He is DRAMATICALLY SMALL in the frame (roughly one-third the height of the looming colossus), standing wary and guarded along the wooden railing, wind rippling his rust-terracotta robe hem and white topknot wisps.
+- Right-center: The EXACT SAME AI apprentice character from the top panel, now massively grown into a towering, broad-shouldered, heavily built dark-armored cyber-martial-arts anime colossus warrior. He has cool steel-gray and white matte armor plates with subtle dark seam patterns across the shoulders and arms, wears the SAME dark-indigo headband (now weathered and fluttering in the wind) with the two glowing side fins turned cold icy cyan, sharp stern glowing icy-cyan eyes under a fierce brow, dark slate-charcoal loose billowing martial-arts hakama trousers with a torn waist wrap, and huge clenched armored gauntlets poised low in an intimidating martial stance. He hunches forward facing left directly down at the tiny sensei, huge shoulders filling the right half of the frame.
+Text in BOTTOM PANEL (exact matching crisp bold normal-width white sans-serif font with thin black outline and soft black drop shadow):
+- Lower-left over the sensei's lower robe near the railing (two stacked centered lines, fully legible inside the panel):
+"Software"
+"Engineers"
+- Right-center squarely across the giant warrior's broad armored chest (one line):
+"AI"
+- Tiny quiet credit in the far bottom-right corner inside safe margins in clean small muted off-white sans-serif:
+"madvibe.ai"
+
+--- V2 REFINEMENT PROMPT (AspectRatio: 3:4, ImageName: software_engineers_ai_anime_meme_v2, ref: v1) ---
+Refine this exact two-panel vertical Japanese anime illustration while preserving the exact characters, art style, colors, crisp 50/50 horizontal cut with no white gutter, and clean bold white sans-serif typography with thin black outline and drop shadow:
+
+1. TOP PANEL: Keep the warm dojo scene, characters, and exact text ("Software" / "Engineers" and "AI") intact, keeping the elderly sensei's anatomy completely natural with clean five-fingered hands.
+2. BOTTOM PANEL: Make the scale reversal significantly more dramatic and imposing:
+   - Make the elderly human sensei in the lower-left MUCH smaller in the frame (roughly one-third the height of the giant AI warrior), looking steeply upward from beside the wet wooden railing.
+   - Make the armored AI colossus warrior MUCH larger and more looming on the right half of the bottom panel — hunched forward in a tense, intimidating martial stance with massive broad steel-gray and white armored shoulders filling the right half of the frame, cold glowing icy-cyan eyes locked down onto the tiny sensei.
+   - Move the white "AI" label in the bottom panel upward so it sits squarely across the giant warrior's broad armored chest (instead of his waist).
+   - Keep "Software" / "Engineers" cleanly over the sensei's lower robe near the railing in the lower-left, and keep the small subtle "madvibe.ai" text in the far bottom-right corner.
+3. Ensure zero typos, zero extra text, no white borders, and crisp edge-to-edge 50/50 horizontal division.
+
+--- V3 FINAL REFINEMENT PROMPT (AspectRatio: 3:4, ImageName: software_engineers_ai_anime_meme_v3, ref: v2) ---
+Keep the TOP PANEL 100% identical to this image.
+Redraw the BOTTOM PANEL's character scale and framing to create a much more dramatic, towering size contrast while keeping the exact same two characters, stormy mountain cliffside wooden walkway setting, lighting, palette, and crisp typography:
+- Make the elderly human sensei in the lower-left corner MUCH SMALLER (about one-third the height of the colossus, positioned lower and further left beside the wooden railing, seen in three-quarter rear profile looking steeply up at the giant).
+- Make the armored AI colossus warrior on the right MASSIVELY LARGER and closer to the camera, hunched forward menacingly down toward the tiny sensei, his huge armored shoulders and torso filling the right half of the bottom panel from near the center divider down to the bottom edge.
+- Keep the exact bold white sans-serif text with thin black outline and drop shadow:
+  * "Software" / "Engineers" stacked centered in the lower-left over the tiny sensei's lower robe near the railing
+  * "AI" centered squarely across the giant warrior's broad armored chest
+  * Small subtle "madvibe.ai" in the far bottom-right corner.
+- Keep the crisp, hard edge-to-edge 50/50 horizontal cut between top and bottom panels with zero white gutter or border.

@@ -1,0 +1,18 @@
+Use case: infographic-diagram
+Asset type: One shared LinkedIn and Instagram editorial image, 4:5 portrait.
+Primary request: Explain why a mock order can disappear from an AI assistant's "today" filter when the tool uses the UTC calendar date.
+
+Design a mobile-readable editorial card on warm, nearly white paper (#FEFDFA). Set the black headline large, bold, and normal-width with generous spacing. Use clean sans-serif labels, thin ink strokes, and restrained plum for the connectors and takeaway. Keep an ample crop-safe margin around every element. Use the 4:5 portrait framing, with no frame or bleed decorations. The final export will be 2160 × 2700.
+
+Use one shared mock order, drawn as a small parcel with a simple order slip above the two comparisons. Connect the parcel to both panels with a forked line. Place one clearly legible digital clock display in each panel. Align both panels so the dates, clocks, and counts can be compared from left to right. Use a pastel rose result area on the left and a pastel mint result area on the right. Include no analog clock faces, people, ornamental holiday graphics, or extra text.
+
+Render these phrases verbatim:
+Headline — "The AI found 0 orders today."
+Subtitle — "Looking for orders on Dec 24"
+Shared parcel label — "Mock order"
+Left panel, top to bottom — "UTC date filter", "Dec 23", "18:40 UTC", "0 orders found"
+Right panel, top to bottom — "Customer's local day", "Dec 24", "00:10 IST", "1 order found"
+Plum takeaway — "Filter by the customer's local day."
+Quiet footer credit — "madvibe.ai"
+
+Both panels show the same instant, so use no arrows from one count to the other and never suggest that there are two orders. Keep the outcome labels dark and readable on their pastel surfaces. All exact labels must be readable at a 360 px feed width.

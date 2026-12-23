@@ -37,6 +37,8 @@ deferred means the topic is valid but outside the active course phase.
 | LI-037 | The AI found 3 tickets. There were 5. | Build proof | A ticket assistant can report a partial page count as the total | Offline Python demo with five mock tickets across two pages | Phase 0.8 | 1 | scheduled |
 | LI-038 | The money left my account. Where’s my train ticket? | Community | A travel assistant can mistake a debit for a completed booking | IRCTC payment alert and Rail Connect failed-transaction guide | Phase 0.8 | 1 | scheduled |
 | LI-039 | If developer tools could talk | Community | A success signal can hide a repeated charge, a slow step, or a flaky test | Fictional satire grounded in HTTP retry semantics and pytest guidance | Phase 0.5 / 0.7 / 0.8 | 1 | scheduled |
+| LI-040 | We taught it a few tricks. Now it wants the dojo. | Community | AI coding helpers grew from small autocomplete assistants into tool-calling systems needing permissions, tests, and guardrails | Fictional anime two-panel meme; original characters inspired by Goodluck Tonison's reversal format | User-requested meme adaptation | 1 | scheduled |
+| LI-042 | The AI found 0 orders today. | Build proof | An order assistant can miss an order when its tool filters by UTC calendar date | Offline Python run with one mock order and checks at both local-day boundaries | Phase 0.8 | 1 | scheduled |
 
 ## AI Update candidates
 
@@ -50,6 +52,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-027 | Frostbite: how AI agents designed a CPU | Authority | Explain the shared specification and pre-silicon evidence limit | Architect Labs, 18 November 2026 | scheduled |
 | LI-031 | Amazon Ergo: what "open weights" means at 1.1T parameters | Authority | Separate cluster-scale weight footprints (~626 GB+) and custom MaaS license terms from managed Bedrock claims | AboutAmazon & Hugging Face Amazon-FMR/Ergo, 1 December 2026 (direct primary-page verification pending) | brief |
 | LI-033 | Turn a wrong SQL answer into your first agent eval | Authority | Use a SQL failure to explain how to check an agent’s final answer against a known total | Google and Kaggle course announcement, 7 December 2026, and replay of the saved LI-032 query outputs | scheduled |
+| LI-041 | The AI wrote the code. Rattle asked for proof. | Authority | Show what a proof establishes when a function's contract is too loose | Anthropic's Rattle research preview and an illustrative checkout contract | scheduled |
 
 ## Approved standalone posts
 
