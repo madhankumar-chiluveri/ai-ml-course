@@ -1,0 +1,32 @@
+Use case: infographic-diagram
+Asset type: One shared LinkedIn and Instagram editorial architecture card, 4:5 portrait.
+Primary request: Show why one AI product separates state across PostgreSQL, pgvector (as an extension inside Postgres), and Redis by matching each store to what happens if its data is lost or approximated.
+
+Design a clean, airy, mobile-readable editorial technical diagram on warm, nearly white paper (#FEFDFA). Set the black headline (#100F0F) large, bold, normal-width sans-serif with generous letter spacing, open counters, and clear word gaps. Use clean normal-width sans-serif labels (no handwriting fonts, no condensed or compressed headings), thin dark ink outlines (2 to 3 px, #100F0F), rounded corners, subtle open line icons, and restrained annotation plum (#7C3154) for short reading cues and key connectors. Keep ample crop-safe outer margins around every element. Use 4:5 portrait framing with no outer border frame, no bleed decorations, and no characters, people, logos, or brand mascots. Target final export: 2160 × 2700.
+
+Layout, top to bottom:
+1. Top header: Headline and short plum subtitle beneath it.
+2. Center source node: One small centered rounded pill labeled "AI agent service" with a simple clean outline icon. From it, three thin curved arrows fan downward to the three stacked-or-side-by-side storage panels below.
+3. Main diagram (three cleanly aligned vertical columns or well-spaced horizontal rows — use three balanced side-by-side columns with wide padding so all text stays large and crisp at 360 px feed width; if horizontal space makes text tight, use three wide full-width stacked horizontal rows instead, which is even more readable on mobile!):
+   Use THREE WIDE FULL-WIDTH STACKED HORIZONTAL BANDS (much more readable on 4:5 mobile!).
+   Group the top two bands (PostgreSQL and pgvector) inside ONE subtle thin dashed rounded container labeled in small plum text at its top-right corner: "Same Postgres server". Leave the third band (Redis) clearly outside that dashed container to emphasize it is a separate ephemeral store.
+   Each band has its pastel fill, thin dark ink outline, a clean minimalist outline icon on the left, bold store name + question, and short crisp details on the right:
+   - Band 1 (Mint #DDF6E9): Title "PostgreSQL" · Plum cue "What is true?" · Text "Users, runs, checkpoints" · Bottom tag "Cannot lose a row"
+   - Band 2 (Lilac #ECE6FF): Title "pgvector (extension)" · Plum cue "What is similar?" · Text "Embeddings, distance search" · Bottom tag "Approximate by design"
+   - Band 3 (Sky #DFF2FF): Title "Redis" · Plum cue "How many, right now?" · Text "Rate limits, TTL cache" · Bottom tag "Safe to lose on restart"
+4. Subtle curved arrow connects "AI agent service" cleanly into PostgreSQL, pgvector, and Redis (via a neat left-side vertical rail with three branch arrows so arrows never cross any text).
+5. Bottom takeaway band (Butter #FFF1B8 with thin dark ink outline and small lightbulb line icon): bold dark ink text "Match the store to what breaks if it disappears."
+6. Quiet centered footer credit in small muted dark text (#575653): "madvibe.ai"
+
+Render these exact phrases verbatim, with zero typos and zero extra text:
+- Headline: "One AI product. Three kinds of state."
+- Subtitle: "Pick the store by what you can afford to lose."
+- Source pill: "AI agent service"
+- Dashed group label: "Same Postgres server"
+- Band 1: "PostgreSQL" / "What is true?" / "Users, runs, checkpoints" / "Cannot lose a row"
+- Band 2: "pgvector (extension)" / "What is similar?" / "Embeddings, distance search" / "Approximate by design"
+- Band 3: "Redis" / "How many, right now?" / "Rate limits, TTL cache" / "Safe to lose on restart"
+- Takeaway: "Match the store to what breaks if it disappears."
+- Footer credit: "madvibe.ai"
+
+Strict exclusions: no millisecond timings, no latency numbers, no benchmark scores, no cloud vendor logos, no characters, no dates, no extra bullets or footnotes. Keep every label dark, high-contrast, generously spaced, and clearly readable at 360 px mobile feed width.
