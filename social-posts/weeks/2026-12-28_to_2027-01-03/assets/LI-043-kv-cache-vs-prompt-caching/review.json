@@ -1,0 +1,31 @@
+{
+  "file": "d:\\madhan-utils\\learning\\courses\\ai-ml-course\\social-posts\\weeks\\2026-12-28_to_2027-01-03\\assets\\LI-043-kv-cache-vs-prompt-caching\\LI-043-kv-cache-vs-prompt-caching.mp4",
+  "sizeMb": 7.24,
+  "durationS": 86.27,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "theme": "dark-studio",
+  "voice": "af_heart",
+  "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 533 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+  "audio": "aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 161 kb/s (default)",
+  "bt709": true,
+  "faststart": true,
+  "loudness": {
+    "integratedLufs": -16.1,
+    "truePeakDbfs": -1.3
+  },
+  "blacks": [],
+  "freezes": [],
+  "beats": 8,
+  "captionChunks": 52,
+  "sfxEvents": 19,
+  "renderStats": {
+    "totalFrames": 2589,
+    "captured": 762,
+    "reused": 1827,
+    "reusePct": 71,
+    "wallSec": 116.43,
+    "errors": []
+  },
+  "contactSheet": "d:\\madhan-utils\\learning\\courses\\ai-ml-course\\social-posts\\weeks\\2026-12-28_to_2027-01-03\\assets\\LI-043-kv-cache-vs-prompt-caching\\contact-sheet.jpg"
+}

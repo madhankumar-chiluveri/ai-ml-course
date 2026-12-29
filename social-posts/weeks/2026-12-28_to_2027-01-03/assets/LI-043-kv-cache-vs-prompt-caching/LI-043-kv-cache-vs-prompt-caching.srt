@@ -1,0 +1,207 @@
+1
+00:00:00,390 --> 00:00:02,169
+KV-cache and prompt caching
+
+2
+00:00:02,169 --> 00:00:03,620
+sound like the same feature.
+
+3
+00:00:04,040 --> 00:00:04,470
+They are not.
+
+4
+00:00:04,540 --> 00:00:05,608
+And one line in your
+
+5
+00:00:05,608 --> 00:00:07,019
+prompt can silently break
+
+6
+00:00:07,019 --> 00:00:07,820
+the second one.
+
+7
+00:00:08,910 --> 00:00:10,853
+An LLM writes one token
+
+8
+00:00:10,853 --> 00:00:11,430
+at a time.
+
+9
+00:00:12,000 --> 00:00:12,651
+Without a KV-cache,
+
+10
+00:00:12,726 --> 00:00:14,462
+every new word forces the
+
+11
+00:00:14,462 --> 00:00:16,569
+GPU to recompute attention
+
+12
+00:00:16,569 --> 00:00:18,360
+for every earlier token.
+
+13
+00:00:19,467 --> 00:00:21,529
+A KV-cache fixes that inside
+
+14
+00:00:21,529 --> 00:00:22,257
+one request.
+
+15
+00:00:22,797 --> 00:00:24,515
+The GPU saves each token's
+
+16
+00:00:24,515 --> 00:00:25,887
+Key and Value tensors in
+
+17
+00:00:25,887 --> 00:00:27,488
+VRAM, so the next token
+
+18
+00:00:27,488 --> 00:00:28,682
+reads them instead of
+
+19
+00:00:28,682 --> 00:00:29,647
+starting over.
+
+20
+00:00:30,830 --> 00:00:32,640
+Now a second API call
+
+21
+00:00:32,640 --> 00:00:34,049
+arrives with the same
+
+22
+00:00:34,049 --> 00:00:36,462
+3,500-token system prompt
+
+23
+00:00:36,462 --> 00:00:37,010
+and tools.
+
+24
+00:00:37,580 --> 00:00:39,225
+That per-request KV-cache is
+
+25
+00:00:39,225 --> 00:00:40,410
+gone, so you pay to
+
+26
+00:00:40,410 --> 00:00:41,560
+prefill it again.
+
+27
+00:00:42,697 --> 00:00:44,065
+Prompt caching solves that
+
+28
+00:00:44,065 --> 00:00:44,947
+across requests.
+
+29
+00:00:45,427 --> 00:00:47,487
+Providers reuse computed KV
+
+30
+00:00:47,487 --> 00:00:48,705
+states for matching
+
+31
+00:00:48,705 --> 00:00:51,117
+prefixes past 1,024 tokens,
+
+32
+00:00:51,507 --> 00:00:52,967
+cutting cached read cost by
+
+33
+00:00:52,967 --> 00:00:54,337
+50 to 90 percent.
+
+34
+00:00:55,474 --> 00:00:56,564
+Here is the silent trap.
+
+35
+00:00:57,104 --> 00:00:58,381
+Matching runs top down from
+
+36
+00:00:58,381 --> 00:00:58,946
+token one.
+
+37
+00:00:59,086 --> 00:01:00,809
+Put a changing timestamp or
+
+38
+00:01:00,809 --> 00:01:02,267
+user ID on line one,
+
+39
+00:01:02,342 --> 00:01:04,596
+and every static token below
+
+40
+00:01:04,596 --> 00:01:05,654
+it misses the cache.
+
+41
+00:01:06,744 --> 00:01:08,064
+The fix takes two seconds.
+
+42
+00:01:08,454 --> 00:01:09,474
+Put static tools,
+
+43
+00:01:09,604 --> 00:01:10,887
+instructions, and docs
+
+44
+00:01:10,887 --> 00:01:12,409
+first, and move timestamps
+
+45
+00:01:12,409 --> 00:01:13,874
+and user data to the bottom.
+
+46
+00:01:14,394 --> 00:01:15,906
+Now the whole prefix hits
+
+47
+00:01:15,906 --> 00:01:16,494
+warm cache.
+
+48
+00:01:17,601 --> 00:01:19,651
+KV-cache speeds up one reply.
+
+49
+00:01:19,981 --> 00:01:21,318
+Prompt caching cuts cost
+
+50
+00:01:21,318 --> 00:01:22,291
+across replies.
+
+51
+00:01:22,761 --> 00:01:23,944
+Check the first five lines
+
+52
+00:01:23,944 --> 00:01:25,301
+of your system prompt today.
