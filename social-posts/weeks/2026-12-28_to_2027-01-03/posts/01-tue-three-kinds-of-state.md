@@ -1,10 +1,21 @@
 ---
 post_id: LI-011
-status: review
+status: scheduled
 intended_date: 2026-12-29
 scheduled_at: 2026-12-29T16:00:00+05:30
 instagram_scheduled_at: 2026-12-29T19:00:00+05:30
 timezone: Asia/Kolkata
+buffer_scheduling_status: scheduled_verified
+buffer_verified_on: 2026-12-29
+buffer_organization: My organization
+buffer_linkedin_post_id: 6b3335085a6ad1030a1e6ada
+buffer_instagram_post_id: 6b33350813c76ae06219e87e
+buffer_linkedin_media_asset_id: 6b3334b838c905d7d84a6f33
+buffer_instagram_media_asset_id: 6b3334b838c905d7d84a6f33
+media_host: Buffer
+media_url: https://buffer-media-uploads.s3.amazonaws.com/6ae187bda9c35b2c815e7173/6b3334b838c905d7d84a6f33
+media_expiry: The verified Buffer media URL has no expiry parameter.
+local_media_commit: b777a161c3f71f48afc68ff2e6977a4119a85607
 media_sha256: 0B52C5A4464E72BC234C1E73C64B86F59ECD574E615CFBC039BB3BB479A7550C
 pillar: authority
 format: single_image

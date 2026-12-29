@@ -2,7 +2,7 @@
 week_start: 2026-12-28
 week_end: 2027-01-03
 timezone: Asia/Kolkata
-status: planning
+status: scheduled
 theme: Storage boundaries and engineering trade-offs
 ---
 
@@ -12,7 +12,7 @@ Open the week with a concrete Production Blueprint grounded in Phase 0.15 so rec
 
 | Day | Post ID and file | Pillar | Format | Goal | Status |
 |---|---|---|---|---|---|
-| Tue 29 | [LI-011 — One AI product has at least three kinds of state](posts/01-tue-three-kinds-of-state.md) | `authority` | Shared single image (4:5, 2160 × 2700) | LinkedIn and Instagram saves | review |
+| Tue 29 | [LI-011 — One AI product has at least three kinds of state](posts/01-tue-three-kinds-of-state.md) | `authority` | Shared single image (4:5, 2160 × 2700) | LinkedIn and Instagram saves | Buffer verified automatic publishing. LinkedIn at 4 PM IST and Instagram at 7 PM IST. |
 
 ## Retrospective
 
