@@ -13,6 +13,7 @@ Open the week with a concrete Production Blueprint grounded in Phase 0.15 so rec
 | Day | Post ID and file | Pillar | Format | Goal | Status |
 |---|---|---|---|---|---|
 | Tue 29 | [LI-011 — One AI product has at least three kinds of state](posts/01-tue-three-kinds-of-state.md) | `authority` | Shared single image (4:5, 2160 × 2700) | LinkedIn and Instagram saves | Buffer verified automatic publishing. LinkedIn at 4 PM IST and Instagram at 7 PM IST. |
+| Wed 30 | [LI-043 — KV-cache vs. prompt caching](posts/02-wed-kv-cache-vs-prompt-caching.md) | `authority` | Vertical animated explainer video (9:16, 1080 × 1920, 86.3s, synced voiceover + captions) | LinkedIn and Instagram saves | Buffer verified automatic publishing. LinkedIn at 4 PM IST and Instagram at 7 PM IST. |
 
 ## Retrospective
 

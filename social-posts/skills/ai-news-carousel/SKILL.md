@@ -21,9 +21,9 @@ Use the saved profile and audit as historical context, not a live account refres
 State the coverage date when discussing past performance. Do not assume access to every published post.
 Avoid a duplicate story unless new evidence or a distinct audience angle justifies returning to it.
 
-This series is an explicit exception to the Phase 0 restriction and the shared skill's required AI-product engineering consequence.
+This series is an explicit exception to the shared skill's required AI-product engineering consequence.
 A useful explanation, creative perspective, informed discussion, or curated discovery can justify the topic.
-Source analysis does not establish completed study or hands-on experience. Keep ordinary course posts within the active phase.
+Source analysis does not establish completed study or hands-on experience. Ordinary course posts can draw from any curriculum phase (Phases 0–8).
 Choose the pillar for the edition's goal; use `proof_type: source_analysis` for sourced analysis.
 
 ## Find a worthwhile story

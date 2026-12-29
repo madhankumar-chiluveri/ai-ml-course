@@ -10,7 +10,7 @@ Turn a recognisable engineering frustration into one visual joke. The reader sho
 
 ## Fit the content system
 
-Read [the social content rules](../../README.md) for the active course phase, audience, and publishing workflow.
+Read [the social content rules](../../README.md) for positioning, audience, and publishing workflow.
 Use the workspace `linkedin-content-system` skill for positioning, evidence, platform adaptation, and production delivery.
 Humour is an editorial treatment. Keep the existing pillar and goal; community content is a common fit.
 
@@ -20,7 +20,7 @@ Use those archetypes when humour supports an actual technical breakdown or confi
 ## Find the joke
 
 1. Identify a specific situation the target engineer could recognise: input, action, expected result, and actual result.
-2. Connect it to a concept in the active course phase and an AI-product consequence.
+2. Connect it to a concept from any curriculum phase (Phases 0–8) and an AI-product consequence.
 3. Identify the mismatch: misplaced confidence, repeated failure, hidden state, delayed output, or an inconvenient system response.
 4. Choose one comic mechanism and write the shortest setup and punchline that preserve it.
 5. Choose the visual scene after the mechanism. Use [scenario patterns](references/scenario-patterns.md) for grounded examples.
@@ -95,4 +95,4 @@ If the concept needs several explanatory paragraphs, simplify the joke or return
 
 ## Invocation example
 
-> Use the engineering-humour skill to suggest three original jokes from the current course phase. Give each a technical premise, short setup and punchline, suitable visual scene, and evidence boundary. Recommend one concept. Return briefs only.
+> Use the engineering-humour skill to suggest three original jokes from any curriculum phase. Give each a technical premise, short setup and punchline, suitable visual scene, and evidence boundary. Recommend one concept. Return briefs only.

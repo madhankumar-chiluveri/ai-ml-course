@@ -1,9 +1,14 @@
 ---
 post_id: LI-043
-status: review
+status: scheduled
 intended_date: 2026-12-30
 scheduled_at: 2026-12-30T16:00:00+05:30
 instagram_scheduled_at: 2026-12-30T19:00:00+05:30
+linkedin_buffer_post_id: 6b33f98a8c7ad6599fe24286
+instagram_buffer_post_id: 6b33f98e83506ddadddc0f17
+buffer_video_asset_id: 6b33f979b7bc0dfc31031709
+media_commit: 928cc0b
+publishing_mode: automatic
 timezone: Asia/Kolkata
 pillar: authority
 format: video

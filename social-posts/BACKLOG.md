@@ -1,18 +1,18 @@
 # LinkedIn Content Backlog
 
-This is the durable idea queue. Course ideas follow the learner's current phase; the separate AI Update series covers sourced trending AI topics. IDs remain stable when an idea is deferred.
+This is the durable idea queue. Course ideas can come from any curriculum phase (Phases 0–8); the separate AI Update series covers sourced trending AI topics. IDs remain stable when an idea is parked.
 
 ## Current scope
 
-Only Phase 0 — Engineering Foundations course ideas are active. Later-phase course ideas remain deferred until their phase is active. The [AI Update series](skills/ai-news-carousel/SKILL.md) can cover any sourced trending AI topic beyond Phase 0 without presenting it as completed study or a tested result. A product release or engineering consequence is not required.
+Course ideas from **all curriculum phases (Phases 0–8)** are active—there is no Phase 0 restriction. Connect course posts to a concrete AI-product consequence, and state clearly whether the backing evidence is a runnable proof, completed note, or source analysis. The [AI Update series](skills/ai-news-carousel/SKILL.md) covers any sourced trending AI topic; a product release or engineering consequence is not required.
 
 ## Status vocabulary
 
 idea → brief → draft → review → scheduled → published → measured → archived
 
-deferred means the topic is valid but outside the active course phase.
+deferred means the topic is valid and parked for later (not blocked by course phase).
 
-## Phase 0 active candidates
+## Active course candidates
 
 | ID | Working idea | Pillar | Audience problem | Source / evidence | Source | Priority | Status |
 |---|---|---|---|---|---|---:|---|
@@ -39,6 +39,7 @@ deferred means the topic is valid but outside the active course phase.
 | LI-039 | If developer tools could talk | Community | A success signal can hide a repeated charge, a slow step, or a flaky test | Fictional satire grounded in HTTP retry semantics and pytest guidance | Phase 0.5 / 0.7 / 0.8 | 1 | scheduled |
 | LI-040 | We taught it a few tricks. Now it wants the dojo. | Community | AI coding helpers grew from small autocomplete assistants into tool-calling systems needing permissions, tests, and guardrails | Fictional anime two-panel meme; original characters inspired by Goodluck Tonison's reversal format | User-requested meme adaptation | 1 | scheduled |
 | LI-042 | The AI found 0 orders today. | Build proof | An order assistant can miss an order when its tool filters by UTC calendar date | Offline Python run with one mock order and checks at both local-day boundaries | Phase 0.8 | 1 | scheduled |
+| LI-043 | KV-cache vs. prompt caching: why one line at the top breaks your bill | Authority | Engineers mix up per-request VRAM KV-cache with cross-request prefix caching and bust prompt caches with line-1 dynamic fields | Anthropic & OpenAI prompt-caching docs (verified 29 Dec 2026) + 86.3s synced animated explainer video | Phase 4.9 | 1 | scheduled |
 
 ## AI Update candidates
 
@@ -63,18 +64,18 @@ deferred means the topic is valid but outside the active course phase.
 | LI-034 | Claude Code after lunch | Community | A resumed coding session can repeat work when earlier reasoning is dropped | Fictional meme based on Anthropic's April 2026 Claude Code postmortem | scheduled |
 | LI-035 | Smoke, sanity, regression, and AI-first checks | Authority | Deterministic checks pass while probabilistic, retrieval, tool-contract, and injection failures slip into production | Phase 0.5 pytest baseline plus Anthropic agent evals guide (Jan 2026) and OWASP LLM Top 10 (2025) | scheduled |
 
-## Deferred until their course phase is active
+## Active later-phase candidates (Phases 1–7)
 
 | ID | Working idea | Source | Status |
 |---|---|---|---|
-| LI-001 | Dot product versus cosine can rank embeddings differently | Phase 1.4 | deferred |
-| LI-003 | A working LangGraph demo is not a production agent | Phases 6–7 | deferred |
-| LI-004 | Flutter should call an authenticated agent API, not tools directly | Current work + Phase 6 | deferred |
-| LI-005 | A prompt improved by 3.43 points but was not statistically better | Phase 1.10 | deferred |
-| LI-006 | Rank-8 LoRA is small, but rank 8 is not always enough | Phase 1.3 | deferred |
-| LI-007 | Naive softmax returns NaN while stable softmax works | Phase 1.12 | deferred |
-| LI-010 | Unit tests are not agent evaluations | Phase 0.5 / Phases 7.4–7.5 | deferred |
+| LI-001 | Dot product versus cosine can rank embeddings differently | Phase 1.4 | idea |
+| LI-003 | A working LangGraph demo is not a production agent | Phases 6–7 | idea |
+| LI-004 | Flutter should call an authenticated agent API, not tools directly | Current work + Phase 6 | idea |
+| LI-005 | A prompt improved by 3.43 points but was not statistically better | Phase 1.10 | idea |
+| LI-006 | Rank-8 LoRA is small, but rank 8 is not always enough | Phase 1.3 | idea |
+| LI-007 | Naive softmax returns NaN while stable softmax works | Phase 1.12 | idea |
+| LI-010 | Unit tests are not agent evaluations | Phase 0.5 / Phases 7.4–7.5 | idea |
 
 ## Intake rule
 
-An idea enters a dated week when it is an active-phase course topic or a sourced AI Update with a clear audience angle. Course posts need an AI-product consequence; AI Updates can explain, compare, tell a story, discuss, or curate. Select updates near publication; do not reserve a future headline or change deferred course IDs into news posts.
+An idea enters a dated week when it is a course topic from any phase (Phases 0–8), a standalone technical explainer, or a sourced AI Update with a clear audience angle. Course posts need an AI-product consequence; AI Updates can explain, compare, tell a story, discuss, or curate. Select updates near publication; do not reserve a future headline.

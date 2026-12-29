@@ -90,5 +90,5 @@ Use inside **Production Blueprint**, **Production AI Failure File**, or **Engine
 
 1. **Dialogue hook:** pair a short naive request with one grounding question (`"<Shortcut request>."` / `"Which boundary breaks first?"`).
 2. **Solution-first symptom list:** 3–4 short `→` beats naming what teams try before diagnosing the real constraint.
-3. **Diagnostic shift:** list the concrete engineering checks, boundaries, or Phase 0 mechanics evaluated first.
+3. **Diagnostic shift:** list the concrete engineering checks, boundaries, or underlying mechanics evaluated first.
 4. **Closing punch + optional CTA:** one tight contrast sentence (e.g., accelerating a broken boundary only produces faster rework) plus a practitioner question. Never copy `"Repost to save..."` / `"Follow me"` engagement footers or invented years-of-experience claims.

@@ -8,9 +8,9 @@ Keep delivery lightweight: chosen assets, platform captions, and brief source no
 
 ## Current course scope
 
-Course-derived content is currently limited to **Phase 0 — Engineering Foundations**. Ground these posts in one of its 15 topics and connect it to a concrete AI-product consequence. Later-phase course ideas stay deferred until that phase becomes active.
+Course-derived content is open to **all curriculum phases (Phases 0–8)**—it is not restricted to Phase 0. Ground each course post in a topic from the roadmap and connect it to a concrete AI-product consequence. Be explicit about evidence: do not present source analysis or a conceptual walkthrough as completed coursework or a live production test.
 
-The **AI Update** series is a separate, user-requested track for any trending AI topic: tools, research, creative trends, robotics, industry, policy, culture, or connected developments. It can cover topics beyond Phase 0 without implying completed study or hands-on testing. Use [ai-news-carousel](skills/ai-news-carousel/SKILL.md) to select and verify an audience angle, then create paired carousel assets. A product release or engineering decision is not required. Keep updates to one edition within the normal week; retain course and humour posts.
+The **AI Update** series is a separate, user-requested track for any trending AI topic: tools, research, creative trends, robotics, industry, policy, culture, or connected developments. Use [ai-news-carousel](skills/ai-news-carousel/SKILL.md) to select and verify an audience angle, then create paired carousel assets. A product release or engineering decision is not required. Keep updates to one edition within the normal week; retain course and humour posts.
 
 Each post file contains one chosen **LinkedIn** section and one chosen **Instagram** section. Choose the strongest native format for each platform from the topic and evidence; do not include unused image, carousel, or Reel alternatives.
 
@@ -49,7 +49,7 @@ Each post file contains one chosen **LinkedIn** section and one chosen **Instagr
 | Personal learning narrative | 20–25% | Course progress, changed beliefs, mistakes, and why foundations matter |
 | Community | 10–15% | Focused questions, practitioner comparisons, response posts, and peer spotlights |
 
-No pillar should exceed 60% in one week. The normal cadence is three to five posts when enough briefs are ready. Choose the AI Update pillar for its topic and goal; it does not unlock deferred course posts or require filling every slot.
+No pillar should exceed 60% in one week. The normal cadence is three to five posts when enough briefs are ready. Choose the AI Update pillar for its topic and goal; it does not require filling every slot.
 
 For each proposed publishing date, consult the [posting-time guide](strategy/posting-times.md). Its daily slots are population-based hypotheses, not established personal best times. For the regular news series, prepare Tuesday and recheck Wednesday. A topical follow-up can use another day; the active week's plan owns proposed dates and status. No recurring execution is configured.
 
@@ -137,7 +137,7 @@ Do not duplicate full post copy or raw analytics across files.
 ## Workflow
 
 ```text
-Phase 0 topic or verified AI update → Chosen angle → LinkedIn + Instagram captions/assets
+Curriculum topic (Phases 0–8) or verified AI update → Chosen angle → LinkedIn + Instagram captions/assets
                                    → Review → User posts or schedules manually
                                    → Published → 24 h / 72 h metrics → Retrospective
 ```
